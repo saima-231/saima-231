@@ -96,3 +96,4 @@ I enjoy exploring technology, building practical projects, and learning how inte
 *Curiosity drives learning. Building turns ideas into reality.*
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:6c63ff&height=100&section=footer)
+

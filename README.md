@@ -61,7 +61,7 @@ I enjoy exploring technology, building practical projects, and learning how inte
 
 ### GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=saima-231&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=saima-231&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
 
 ### Contribution Streak
 

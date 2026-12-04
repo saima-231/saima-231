@@ -1,9 +1,9 @@
-![Saima Sultana - Developer Header]\(./header.svg)\
-\
-\# Hi, I'm Saima 👋\
-\
-🎓 \*\*Metropolitan University\*\* | B.Sc. in Computer Science & Engineering\
-\
+[Saima Sultana - Developer Header]\(./header.svg)\
+
+# Hi, I'm Saima 👋\
+
+🎓 \*Metropolitan University\*\* | B.Sc. in Computer Science & Engineering\
+
 💻 Software Development | 🤖 AI & Research\
 \
 I enjoy exploring technology, building practical projects, and learning how intelligent systems work.\
